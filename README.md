@@ -91,8 +91,8 @@ D1–D8 are shown repeated in the table because the PCB can be assembled with al
 
 Once the final circuit was simulated and defined, the PCB was designed in *KiCad* using a **two-layer** architecture, with the layers assigned to the following nets:
 
-- **F.Cu**: +9V
-- **B.Cu**: GND
+- **F.Cu**: GND
+- **B.Cu**: +9V
 
 ### PCB layers in KiCad
 
