@@ -61,7 +61,7 @@ SnowflakeBall-PCB
 ├── kicad_project/   → PCB design files in KiCad
 ├── outputs/         → Manufacturing files
 ├── src/             → Code programmed into the microcontroller
-├── README.es.md/    → Spanish README version
+├── README.es.md/    → Spanish README.md version
 └── README.md
 ```
 
